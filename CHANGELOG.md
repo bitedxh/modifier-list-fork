@@ -6,6 +6,7 @@
 - Fixed `force_show_object()` for objects stored in nested collections.
 - Recursively searched the active view-layer collection tree.
 - Avoided a `KeyError` when an object's collection is not present in the active view layer.
+- Validated the extension package and nested-collection regression path with Blender 5.2.0 LTS.
 
 ## Modifier List 1.7.92 - 14.1.2024
 

@@ -11,6 +11,10 @@ This fork is intended for Blender 4.2 and newer, including the Blender 5.x API c
 - Avoids a `KeyError` when the object's collection is not present in the active view layer.
 - Provides a Blender Extensions manifest for the maintained fork.
 
+## Verification
+
+The 2.0.1 package was validated and installed in an isolated Blender 5.2.0 LTS extension repository. Blender registered all 62 add-on classes, and the nested-collection visibility regression test passed. Blender 5.0-specific validation should still be run before advertising a release as tested on Blender 5.0.
+
 ## Installation
 
 For Blender 4.2 and newer, build or download the extension package and install it from Blender's Extensions preferences or with **Install from Disk**.
