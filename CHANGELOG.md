@@ -1,5 +1,10 @@
 # Changelog
 
+## Modifier List Fork 2.0.2 - 2026-08-14
+
+- Assigned the unique Blender Extensions ID `modifier_list_fork_bitedxh` after the original fork ID conflicted with an existing entry.
+- Rebuilt and revalidated the extension package with Blender 5.2.0 LTS.
+
 ## Modifier List Fork 2.0.1 - 2026-08-14
 
 - Prepared the fork for distribution as a Blender Extension.

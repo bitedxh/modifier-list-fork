@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
-id = "modifier_list_fork"
-version = "2.0.1"
+id = "modifier_list_fork_bitedxh"
+version = "2.0.2"
 name = "Modifier List Fork"
 tagline = "Enhanced Modifier UI with nested view-layer collection support"
 maintainer = "bitedxh"

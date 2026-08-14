@@ -2,7 +2,7 @@
 
 This directory is the editable development copy of Modifier List Fork.
 
-## Local change in 2.0.1
+## Local change in 2.0.2
 
 - Fixed `force_show_object()` for objects stored in nested collections.
 - The active view layer is now searched recursively instead of assuming that an
