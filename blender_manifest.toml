@@ -29,8 +29,10 @@ files = "Save add-on preferences"
 paths_exclude_pattern = [
   "__pycache__/",
   "/.git/",
+  "/.gitignore",
   "/*.zip",
   "/dev_tools/",
   "/source/",
   "/docs/",
+  "/LOCAL_FORK.md",
 ]

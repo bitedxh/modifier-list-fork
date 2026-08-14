@@ -3,7 +3,7 @@ from pathlib import Path
 import subprocess
 
 
-ADDON_MODULE_NAME = "modifier_list"
+ADDON_MODULE_NAME = "modifier_list_fork"
 
 
 def parse_args():

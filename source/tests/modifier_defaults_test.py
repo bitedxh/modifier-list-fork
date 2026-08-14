@@ -3,10 +3,11 @@ import pytest
 import bpy
 from mathutils import Vector
 
+from ... import __package__ as base_package
 from ...modules import modifier_categories
 
 
-ADDON_PREFERENCES = bpy.context.preferences.addons["modifier_list"].preferences
+ADDON_PREFERENCES = bpy.context.preferences.addons[base_package].preferences
 ALL_MODIFIER_TYPES = [mod[2] for mod in modifier_categories.ALL_MODIFIERS_NAMES_ICONS_TYPES]
 MESH_MODIFIER_TYPES = [mod[2] for mod in modifier_categories.MESH_ALL_NAMES_ICONS_TYPES]
 VOLUME_MODIFIER_TYPES = [mod[2] for mod in modifier_categories.VOLUME_ALL_NAMES_ICONS_TYPES]
