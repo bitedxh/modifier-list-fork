@@ -1,0 +1,36 @@
+schema_version = "1.0.0"
+
+id = "modifier_list_fork"
+version = "2.0.1"
+name = "Modifier List Fork"
+tagline = "Enhanced Modifier UI with nested view-layer collection support"
+maintainer = "bitedxh"
+type = "add-on"
+
+website = "https://github.com/bitedxh/modifier-list-fork"
+
+tags = ["Modeling", "User Interface"]
+
+blender_version_min = "4.2.0"
+
+copyright = [
+  "2019 Antti Tikka",
+  "2026 bitedxh",
+]
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Save add-on preferences"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+  "/dev_tools/",
+  "/source/",
+  "/docs/",
+]
